@@ -1,4 +1,4 @@
-const CACHE_NAME = "mahjong-calculator-v10";
+const CACHE_NAME = "mahjong-calculator-v10-1";
 const APP_FILES = [
   "./",
   "./index.html",
